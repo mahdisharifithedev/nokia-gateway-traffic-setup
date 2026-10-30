@@ -21,7 +21,7 @@ send "$rootpass\r"
 # Wait for root prompt (usually ends in #)
 expect "*#*"
 
-send "rm -f /data/sysupgrade_backup.tgz /data/sysupgrade.tgz\r"
+send "rm -f /tmp/sing-box.log /data/sing-box-cache.db /data/sysupgrade_backup.tgz /data/sysupgrade.tgz\r"
 expect "*#*"
 send "wget -q -O /data/sysupgrade_backup.tgz http://$localip:$port/sysupgrade_backup.tgz\r"
 expect "*#*"
